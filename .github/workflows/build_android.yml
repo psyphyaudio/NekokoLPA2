@@ -1,4 +1,4 @@
-name: Build NekokoLPA2
+name: Build NekokoLPA2 Android Only
 
 on:
   push:
